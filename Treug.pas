@@ -1,4 +1,4 @@
-﻿var s,h,a:real;
+﻿var s,h,osn:real;
 begin
 writeln('Введите основание и высоту через пробел');
 readln(a,h);
